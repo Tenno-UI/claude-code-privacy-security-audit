@@ -1,0 +1,13 @@
+# Only documentation and the bundled example belong in this repository.
+*
+!/.gitignore
+!/ACCESS.md
+!/README.md
+!/analysis/
+!/analysis/controls.md
+!/analysis/experiments.md
+!/analysis/plugin-static.md
+!/examples/
+!/examples/local-rules.json
+!/tools/
+!/tools/check_example.py
