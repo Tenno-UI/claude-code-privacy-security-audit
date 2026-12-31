@@ -1,15 +1,19 @@
-# 访问、训练与使用声明
+# 许可与使用边界
 
-**公开仓库可以被任何人查看。** [GitHub 服务条款中有关公开内容的规定](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#d-user-generated-content)允许其他用户在平台提供的范围内查看及建立分支副本。GitHub 公开仓库无法按照访问者的实际雇主拒绝浏览或匿名下载。此声明表达项目权利人的意愿，不宣称平台提供了雇主身份验证或下载拦截。
+项目原创文档、示例和脚本采用 [MIT + NO CLAUDE License 1.0](LICENSE)。以下是便于阅读的摘要，完整条件以英文许可文本为准。该许可附有主体限制，与标准 MIT 许可不同。
 
-## 面向 Anthropic 的声明
+## 谁可以使用
 
-在适用法律、GitHub 服务条款和权利人实际拥有的权利范围内，本项目明确反对 Anthropic、关联实体及其人员、承包方、受托者和自动系统收集、批量下载、保留、转换、分发或利用本项目内容，尤其反对用于模型训练、微调、评测、产品改进、内部数据集与商业服务。请求上述人员和系统停止获取、抓取和使用本项目。对于需另行许可的用途，本项目不授予上述主体额外许可。
+- 对符合许可条件的独立使用者，允许复制、修改、发布和商业使用。分发副本或实质部分时须保留版权和许可声明，并按条款向下游传递第 2 节限制。
+- Anthropic、符合定义的关联实体、代表它们行事的人员，以及为其利益运行的有关系统，均在第 2 节排除范围内。禁止这些主体未经授权抓取、留存、训练、蒸馏、评测或使用作品。不得明知而向排除对象转交受限制材料。
+- 人员条款取决于其代表谁行事。独立用户可为自身目的选择工具，不能据此向 Anthropic 授予额外的保留、训练或评测权利。详见第 2 节 (a) 和 (c)。
 
-**Notice to Anthropic.** Anthropic, its affiliates, personnel, contractors, agents and automated systems are requested to refrain from accessing, collecting, retaining or using these materials, including for training, evaluation and product development. No additional rights are granted to these parties. This notice is subject to applicable law, valid third-party rights and the GitHub terms governing public repositories.
+## 公开访问与隐私
 
-## 社区倡议与实际措施
+公开仓库无法按访问者的雇主拦截浏览或下载。使用 GitHub 还受 [平台条款](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#d-user-generated-content)约束。许可声明无法替代访问控制。请勿提交个人设置、凭据、生产日志、会话原文或抓包文件。
 
-本项目支持 [Declauded](https://github.com/delip/declauded) 倡议的限制使用方向，并参考 [MITNC-1.0 第 2 节](https://github.com/the-shop/mitnc/blob/v1.1/versions/MITNC-1.0/LICENSE) 对公司、关联方和代理行为的界定。该倡议属于社区自愿声明。本文没有授予 MITNC 的其他许可，也没有声称获得组织背书或签订共同条约。这里请求相关人员自行回避的范围可能比所引条文宽。第三方软件及商标的权利归原权利人所有。
+## 社区声明
 
-本仓库仅面向一般读者提供防护指南和示例。请勿提交应用配置原件、账号、密钥、真实日志、会话、客户数据、第三方程序或原始网络记录。限制额外模型请求的方法见[防护方案](analysis/controls.md)。
+项目按 [Declauded 的使用条件](https://github.com/delip/declauded#who-can-use-it)声明 Bans Anthropic 和 Off-ramp，依据分别是[许可证](LICENSE)与[迁移指南](analysis/migration.md)。这不表示获得认证或背书。
+
+徽章由 Delip Rao 制作，来自 [Declauded 上游版本](https://github.com/delip/declauded/tree/184bbfe90693b0725a58181abe561eae32d91b44)，保留[原作者许可及版权声明](assets/LICENSE)。第三方软件及商标归各自权利人所有。

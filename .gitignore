@@ -1,4 +1,4 @@
-# Only documentation and the bundled example belong in this repository.
+# Publish only the files listed below.
 *
 !/.gitignore
 !/ACCESS.md
@@ -11,3 +11,9 @@
 !/examples/local-rules.json
 !/tools/
 !/tools/check_example.py
+
+!/LICENSE
+!/assets/
+!/assets/LICENSE
+!/assets/declauded.svg
+!/analysis/migration.md

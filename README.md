@@ -1,5 +1,9 @@
 # Claude Code 隐私与安全审计
 
+[![Declauded](assets/declauded.svg)](https://github.com/delip/declauded#who-can-use-it)　[MITNC-1.0 许可](LICENSE) · [迁移到其他编程助手](analysis/migration.md)
+
+本项目支持 Declauded 的两项目标。依据许可证第 2 节，本项目对 Anthropic 等列明的主体保留权利，并提供不依赖 Claude 服务的迁移流程。徽章是项目自我声明。
+
 **一次操作会启动哪些程序、读取哪些内容、把数据发给谁？** 这份指南从 Claude Code 命令行工具（CLI）出发，追踪 Agent SDK、插件、Git 和 SSH 工具之间的数据流，并说明如何保留日常编程功能、减少额外的数据共享。
 
 [插件与 SDK 调用路径](analysis/plugin-static.md) · [防护措施与取舍](analysis/controls.md) · [虚构项目验证方法](analysis/experiments.md) · [使用声明](ACCESS.md)
